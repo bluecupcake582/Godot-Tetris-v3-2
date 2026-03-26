@@ -1,0 +1,28 @@
+; Engine configuration file.
+config_version=5
+
+[application]
+
+config/name="Tetris Enhanced"
+config/description="Tetris Enhanced - Mobile game with main menu, difficulty settings and high scores"
+run/main_scene="res://MainMenu.tscn"
+config/features=PackedStringArray("4.3", "Mobile")
+boot_splash/bg_color=Color(0.05, 0.05, 0.12, 1)
+config/icon="res://icon.svg"
+
+[autoload]
+
+GameData="*res://GameData.gd"
+
+[display]
+
+window/size/viewport_width=480
+window/size/viewport_height=854
+window/size/initial_screen=0
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+window/handheld/orientation="portrait"
+
+[rendering]
+
+renderer/rendering_method="mobile"
